@@ -1,0 +1,22 @@
+{
+  "name": "github-widget",
+  "version": "1.0.0",
+  "description": "Dynamic GitHub Insights Widget",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": ["github", "widget", "insights"],
+  "author": "Your Name",
+  "license": "MIT",
+  "dependencies": {
+    "canvas": "^3.2.0",
+    "express": "^5.1.0",
+    "node-fetch": "^3.3.2"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
